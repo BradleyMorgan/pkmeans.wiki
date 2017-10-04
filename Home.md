@@ -1,7 +1,6 @@
-
- pkmeans Parallel K-Means Algorithm Implementation
- initial code by Bradley Morgan
- October 2017
+pkmeans Parallel K-Means Algorithm Implementation
+initial code by Bradley Morgan
+October 2017
 
  The k-means clustering algorithm is used to 
  perform grouping of data points based on their
